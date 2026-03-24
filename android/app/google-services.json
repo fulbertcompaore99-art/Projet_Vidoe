@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124496041038",
+    "project_id": "videos-e721a",
+    "storage_bucket": "videos-e721a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124496041038:android:f5f66a05d86f72304e9f1f",
+        "android_client_info": {
+          "package_name": "com.example.videos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTzjsBV1xvMhUXGMdJ5AL4G6JVGtLY8VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
