@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # videos_app
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Projet_Vidoe
+un apk sur video en ligne 
+>>>>>>> 6b18313c39cd58a03684a40d6919f070dbd599a0
